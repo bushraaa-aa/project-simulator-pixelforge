@@ -1,0 +1,137 @@
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)
+$ cd Desktop
+bash: cd: Desktop: No such file or directory
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)
+$ git clone https://github.com/bushraaa-aa/project-simulator-pixelforge.git
+Cloning into 'project-simulator-pixelforge'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)
+$ cd project-semulation-pixelforge
+bash: cd: project-semulation-pixelforge: No such file or directory
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)
+$ cd project-semulation-pixelforge
+bash: cd: project-semulation-pixelforge: No such file or directory
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)
+$ ls
+project-simulator-pixelforge/
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)
+$ cd project-semulator-pixelforge
+bash: cd: project-semulator-pixelforge: No such file or directory
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)
+$ cd proj
+bash: cd: proj: No such file or directory
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)
+$ cd project-simulator-pixelforge
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (main)
+$ echo "# Changelog" > CHANGELOG.md
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (main)
+$ "# Implemented Features" > PROJECT_FEATURES.md
+bash: # Implemented Features: command not found
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (main)
+$ echo "# Implemented Features" > PROJECT_FEATURES.md
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (main)
+$ ^[[200~git add CHANGELOG.md PROJECT_FEATURES.md~
+bash: $'\E[200~git': command not found
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (main)
+$ git add CHANGELOG.md PROJECT_FEATURES.md
+warning: in the working copy of 'CHANGELOG.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'PROJECT_FEATURES.md', LF will be replaced by CRLF the next time Git touches it
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (main)
+$ git commit -m "chore: add changelog and project features files"
+[main bf59d01] chore: add changelog and project features files
+ 2 files changed, 2 insertions(+)
+ create mode 100644 CHANGELOG.md
+ create mode 100644 PROJECT_FEATURES.md
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (main)
+$ git push origin main
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (4/4), 398 bytes | 398.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/bushraaa-aa/project-simulator-pixelforge.git
+   8306e4e..bf59d01  main -> main
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (main)
+$ git branch dev
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelfor
+ge (main)
+$ git branch stage
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (main)
+$ git branch
+  dev
+* main
+  stage
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (main)
+$ git checkout dev
+Switched to branch 'dev'
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (dev)
+$ git push -u origin dev
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'dev' on GitHub by visiting:
+remote:      https://github.com/bushraaa-aa/project-simulator-pixelforge/pull/new/dev
+remote:
+To https://github.com/bushraaa-aa/project-simulator-pixelforge.git
+ * [new branch]      dev -> dev
+branch 'dev' set up to track 'origin/dev'.
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (dev)
+$ git checkout stage
+Switched to branch 'stage'
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (stage)
+$ git push -u origin stage
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'stage' on GitHub by visiting:
+remote:      https://github.com/bushraaa-aa/project-simulator-pixelforge/pull/new/stage
+remote:
+To https://github.com/bushraaa-aa/project-simulator-pixelforge.git
+ * [new branch]      stage -> stage
+branch 'stage' set up to track 'origin/stage'.
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (stage)
+$ git checkout dev
+Switched to branch 'dev'
+Your branch is up to date with 'origin/dev'.
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (dev)
+$ git push -u origin
+branch 'dev' set up to track 'origin/dev'.
+Everything up-to-date
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (dev)
+$ git checkout stage
+Switched to branch 'stage'
+Your branch is up to date with 'origin/stage'.
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (stage)
+$ git push -u origin stage
+branch 'stage' set up to track 'origin/stage'.
+Everything up-to-date
+
+kfbus@LAPTOP-817ACSMO MINGW64 ~/Downloads/Project(SE)/project-simulator-pixelforge (stage)
+$
